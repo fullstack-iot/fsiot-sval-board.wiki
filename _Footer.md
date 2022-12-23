@@ -1,0 +1,1 @@
+svalboard platform - a simple device for the full stack iot development
