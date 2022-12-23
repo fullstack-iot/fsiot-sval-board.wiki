@@ -10,5 +10,5 @@ A pretty simple device made from scratch to demonstrate my skills in Full Stack 
 * RGB LED - user status led
 * RESET BUTTON - to issue an hardware reset
 * USER BUTTON - to make some action
-* SWD DEBUG CONNECTOR - 4 x 2,54mm male pin header
+* DEBUG CONNECTOR - 2,54mm male pin header
 * TEMPERATURE / HUMIDITY SENSOR - to have some data to capture
